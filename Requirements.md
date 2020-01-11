@@ -7,8 +7,10 @@ What do you want to see in this framework/custom elements?
 
 ***
 # Man
-
-
+* No Vue.
+* Hyper or LighterHTML.
+* Third party stuff to a minimum.
+* Accessiblity
 
 ***
 # Brick

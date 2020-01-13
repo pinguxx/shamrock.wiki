@@ -20,6 +20,7 @@ What do you want to see in this framework/custom elements?
 ***
 # Capitan
 * use hyper or lighterhtml
+* Maybe create a bunch of custom elements that do what vue does for templating?
 * 
 
 ***

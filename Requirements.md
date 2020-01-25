@@ -19,7 +19,7 @@ What do you want to see in this framework/custom elements?
 
 ***
 # Capitan
-* use hyper or lighterhtml
+* use heresy https://github.com/WebReflection/heresy (uses lighterhtml in the back)
 * Maybe create a bunch of custom elements that do what vue does for templating?
 * 
 
